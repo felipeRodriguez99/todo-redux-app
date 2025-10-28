@@ -1,4 +1,5 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, isDevMode } from '@angular/core';
+import { StoreDevtoolsModule } from '@ngrx/store-devtools';
 
 @Component({
   selector: 'app-root',
