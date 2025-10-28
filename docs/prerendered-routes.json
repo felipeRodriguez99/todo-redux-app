@@ -1,5 +1,5 @@
 {
   "routes": {
-    "/": {}
+    "/todo-redux-app": {}
   }
 }

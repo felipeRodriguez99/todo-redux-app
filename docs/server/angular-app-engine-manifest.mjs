@@ -1,6 +1,6 @@
 
 export default {
-  basePath: '/',
+  basePath: '/todo-redux-app',
   supportedLocales: {
   "en-US": ""
 },
